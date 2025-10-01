@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bola-Bola Susu</title>
+
+<style>
+a:link, a:visited {
+  background-color: #f44336;
+  color: white;
+  padding: 14px 25px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+a:hover, a:active {
+  background-color: green;
+</head>
+<body style="font-family: Arial, sans-serif; margin:0; padding:0; background:#fffbe9;">
+
+  <!-- Header -->
+  <table width="100%" border="0" cellspacing="0" cellpadding="20" style="background:#ffcc66; text-align:center;">
+    <tr>
+      <td>
+        <h1 style="margin:0; color:#333;">Bola-Bola Susu</h1>
+        <p style="margin:0; font-size:18px;">Manis, lembut, dan bikin nagih!</p>
+      </td>
+    </tr>
+  </table>
+
+  <!-- Hero Image -->
+  <table width="100%" border="0" cellspacing="0" cellpadding="20" style="text-align:center;">
+    <tr>
+      <td>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLlseYFzx555JDTcsY-n5Dz-IaB12_CMquHIwNhtlU7g&s=10" alt="Bola Bola Susu" width="80%" style="border-radius:10px;">
+      </td>
+    </tr>
+  </table>
+
+  <a href="https://wa.me/+6285785224136" target="https://wa.me/+6285785224136">Pesan sekarang</a>
